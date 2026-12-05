@@ -1,0 +1,6 @@
+{
+  "name": "QADAM — Бут кийим онлайн дүкөнү",
+  "description": "Кыргызча жана орусча бут кийим сатуучу заманбап онлайн дүкөн — WhatsApp аркылуу тез буйрутма берүү.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
